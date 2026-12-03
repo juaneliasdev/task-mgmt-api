@@ -1,5 +1,6 @@
 """Test script for the task API: sends real HTTP requests with `requests` and checks each response."""
 
+import sys
 from datetime import date, timedelta
 from http import HTTPStatus
 from typing import Any
@@ -245,3 +246,4 @@ if __name__ == "__main__":
 
     print("\nTests completados.")
     print(f"{passed}/{len(tests)} tests superados.")
+    sys.exit(0 if passed == len(tests) else 1)

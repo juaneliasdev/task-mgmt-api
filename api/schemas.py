@@ -29,6 +29,10 @@ class TaskUpdate(BaseModel):
 class TaskResponse(BaseModel):
     """Task as returned by the API."""
 
+    # `from_attributes=True` lets Pydantic build this model from an object's attributes (a `TaskDB`
+    # row), not only from a `dict` (Pydantic docs, Models → Arbitrary class instances).
+    model_config = ConfigDict(from_attributes=True)
+
     id: int
     titulo: str
     contenido: str
