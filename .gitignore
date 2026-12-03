@@ -1,0 +1,19 @@
+# Virtual environment (recreate with `uv sync`).
+.venv/
+
+# Python bytecode and tool caches.
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Local SQLite database (created at runtime).
+*.db
+*.db-journal
+
+# Editor / OS files.
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
